@@ -31,7 +31,8 @@
           <input id="email" name="email" type="email" required>
 
           <label for="message">Your Message</label>
-          <textarea id="message" name="message" minlength="10" maxlength="500" required></textarea>
+          <small id="messageHelp">Enter 10–500 characters.</small>
+          <textarea id="message" name="message" minlength="10" maxlength="500" required aria-describedby="messageHelp"></textarea>
 
           <button>Send Message</button>
         </form>
