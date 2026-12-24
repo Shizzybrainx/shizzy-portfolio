@@ -25,13 +25,13 @@
 
         <form onsubmit="showFormMessage(event)">
            <label for="name">Your Name</label>
-           <input id="name" type="text" required>
+           <input id="name" name="name" type="text" required>
 
           <label for="Email">Your Email</label>
-          <input id="email" type="email" required>
+          <input id="email" name="email" type="email" required>
 
           <label for="message">Your Message</label>
-          <textarea id="message" minlength="10" maxlength="500" required></textarea>
+          <textarea id="message" name="message" minlength="10" maxlength="500" required></textarea>
 
           <button>Send Message</button>
         </form>
