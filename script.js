@@ -1,6 +1,6 @@
 function showFormMessage(event) {
   event.preventDefault();
-  const visitorName = event.target.elements.name.value;
+  const visitorName = event.target.elements.name.value.trim();
   event.target.reset();
 
   if (visitorName.toLowerCase() === "shizzy") {
