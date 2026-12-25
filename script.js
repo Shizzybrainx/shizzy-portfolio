@@ -3,6 +3,11 @@ function showFormMessage(event) {
   const visitorName = event.target.elements.name.value;
   event.target.reset();
 
+  if (visitorName === "Shizzy") {
   document.getElementById("formMessage").textContent =
-  `Thanks, ${visitorName}! This practice message was submitted.`;
+    `Welcome back, ${visitorName}! This practice message was submitted.`;
+} else {
+  document.getElementById("formMessage").textContent =
+    `Thanks, ${visitorName}! This practice message was submitted.`;
+}
 }
