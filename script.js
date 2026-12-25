@@ -3,7 +3,7 @@ function showFormMessage(event) {
   const visitorName = event.target.elements.name.value;
   event.target.reset();
 
-  if (visitorName === "Shizzy") {
+  if (visitorName.toLowerCase() === "shizzy") {
   document.getElementById("formMessage").textContent =
     `Welcome back, ${visitorName}! This practice message was submitted.`;
 } else {
