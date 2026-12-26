@@ -143,6 +143,7 @@ form button:hover {
   background-color: #f8fafc;
   border: 1px solid #d1d5db;
   border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .project-card h2 {
